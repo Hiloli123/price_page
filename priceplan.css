@@ -1,0 +1,127 @@
+body{
+    background-color: #f7f0f0;
+}
+
+.header{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    background-color:#dedcf7;
+    text-align: center;
+    padding: 5px;
+    color:#04046e;
+    
+}
+.subheading{
+    font-size: 17px;
+    color:#0000ff
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-self: center;
+    gap: 20px;
+    padding: 15px;
+    
+}
+
+.feature{
+    border: 2px solid #000000;
+    padding: 10px;
+    background-color: #d0cdf6;
+    border-radius: 50px;
+    text-align: center;
+    margin-top: 15px;
+    box-shadow: 10px 10px 5px #d0d0e5;
+
+}
+
+.feature:hover{
+    background:linear-gradient(to right,#9a94ef,#d8d5ed);
+    transform: scale(1.03);
+
+}
+
+.footer{
+
+    background-color: #dedcf7;
+    padding: 7px;
+    justify-items: center;
+    font-size: 15px;
+}
+
+button{
+    text-align: center;
+    background-color: #2e27b2;
+    color:#ffffff;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px ;
+    border-color: #000000;
+    margin-bottom: 15px;
+    width: 80%;
+}
+.button{
+    margin-top:140px;
+}
+.button2{
+    margin-top: 50px;
+}
+button:hover{
+    background-color: #ffffff;
+    color:#000000;
+    
+}
+li{
+    font-size: 20px;
+    padding: 4px;
+    text-align: left;
+    list-style-type: disc;
+}
+#focus{
+    background:linear-gradient(#958ff0,#b9aeee);
+}
+#focus2{
+    background-color: #d0cdf6;
+}
+.price{
+    font-size: 4vh;
+    color: #800080;
+}
+
+.heading{
+    font-size: 5vh;
+}
+.label{
+    font-size: 12px;
+    background: green;
+    color:rgb(255, 255, 255);
+    width: 30%;
+    padding: 5px 2px;
+    justify-self: right;
+    border-radius: 5px;
+    border: 1px solid #800080;
+    
+    margin-top: -17px;
+}
+
+@media (max-width:1024px){
+    .container{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .feature{
+        background-color: #d0cdf6;
+    }
+}
+
+@media (max-width:700px){
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .feature{
+        background-color: #d0cdf6;
+    }
+
+}
+
